@@ -1,0 +1,31 @@
+# kidjinbruh-del — machine-readable project catalog
+
+> Public repositories of kidjinbruh-del. Private repositories and the four web/landing projects moved to private are intentionally omitted.
+
+## Android
+- duet-android: https://github.com/kidjinbruh-del/duet-android — Two-phone task exchange over a phone-hosted TLS endpoint; invitation deep link duet://join/...; APK in Releases. Java 17. Topics: android, java, tls, deep-link, peer-to-peer, local-first.
+- webview-preview: https://github.com/kidjinbruh-del/webview-preview — Android WebView preview for local HTML pages with drag-and-drop, recent files and dark theme.
+- repair-master-android: https://github.com/kidjinbruh-del/repair-master-android — Offline electronics repair reference for Android, 89 step-by-step guides. Kotlin + Jetpack Compose.
+- mood-diary: https://github.com/kidjinbruh-del/mood-diary — Mood self-tracking (1-7, tags, sleep/sport), percentage picture, patterns and PDF report. PC + Android (Capacitor), local data only.
+- chronic-notebook-android: https://github.com/kidjinbruh-del/chronic-notebook-android — Android diary for chronic conditions: records, symptoms, dynamics and notes, local-only data.
+- medicine-storage: https://github.com/kidjinbruh-del/medicine-storage — Home medicine inventory: leftovers, expiry dates and usage risks. Offline, no permissions.
+- meow-meow-zapisi: https://github.com/kidjinbruh-del/meow-meow-zapisi — Workshop notebook: repair orders, checklists, spare parts, notes and photos. Kotlin + Compose + Room, offline.
+- speedmeter-android: https://github.com/kidjinbruh-del/speedmeter-android — Internet speed test on Android: download, upload, latency, jitter; offline history. Kotlin + Compose.
+
+## Network / IT / tools
+- netpulse-monitor: https://github.com/kidjinbruh-del/netpulse-monitor — Local NOC and IT automation hub: device discovery, SNMP, L2 map, Windows PC fleet (WinRM), work journal, runbooks, IDS, SLA, REST API, SSE, Prometheus. Python stdlib + SQLite.
+- network-doctor: https://github.com/kidjinbruh-del/network-doctor — MikroTik/Keenetic Wi-Fi diagnostics, Health Score, no-internet root cause, HTML/PDF reports. Python + customtkinter.
+- pc-doctor: https://github.com/kidjinbruh-del/pc-doctor — Read-only PowerShell analysis of unexpected Windows shutdowns and reboots using event logs.
+- device-lab: https://github.com/kidjinbruh-del/device-lab — Phone as a lab: browser dashboard, adb-driven scenarios and layout checks. PowerShell, no external dependencies.
+- rfc-garden: https://github.com/kidjinbruh-del/rfc-garden — Interactive visualization of network protocols as a living ecosystem. JavaScript + Canvas.
+- curiosity-lab: https://github.com/kidjinbruh-del/curiosity-lab — Research lab: curiosity-driven self-learning agents and an autonomous LLM agent with real computer tools. Python + numpy.
+- twitch-aggregator: https://github.com/kidjinbruh-del/twitch-aggregator — Multi-agent Twitch view-bot forensics: realtime chat archive, audience adjacency, farm detection and LLM dossiers.
+- plan-local: https://github.com/kidjinbruh-del/plan-local — Local task and reminder planner without cloud; data stays on the device.
+
+## Games / experiments
+- AutoMiners: https://github.com/kidjinbruh-del/AutoMiners — Client-side JavaScript mod for Mindustry v8 with automated mining drones.
+- drevo-yazyka: https://github.com/kidjinbruh-del/drevo-yazyka — Language meaning tree: structure of word senses and semantic links, Russian linguistics.
+
+## Forks
+- P2P_Core: https://github.com/kidjinbruh-del/P2P_Core — Fork of the P2P_Core mesh protocol (v2.0 msgpack router/transport/sessions).
+- rce-pve-auto: https://github.com/kidjinbruh-del/rce-pve-auto — Fork: Proxmox VE automation.
