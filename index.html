@@ -71,29 +71,36 @@ h1 span{display:block;color:var(--accent)}
 .more-projects{display:none;grid-template-columns:repeat(3,1fr);gap:18px}.more-projects.visible{display:grid}
 .toggle{display:block;margin:28px auto 80px;background:transparent;color:var(--accent);border:1px solid #37303f;border-radius:999px;padding:13px 26px;font:inherit;font-size:10px;letter-spacing:.18em;text-transform:uppercase;cursor:pointer}
 .toggle:hover{border-color:var(--accent)}
+.menu{display:none;flex-wrap:wrap;gap:22px;padding:14px 0;border-bottom:1px solid var(--line)}
+.menu.open{display:flex}
+.menu a{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);text-decoration:none}
+.menu a:hover{color:var(--accent)}
+.burger{background:none;border:0;cursor:pointer;padding:0}
+.crumb a{color:var(--muted);text-decoration:none}.crumb a:hover{color:var(--accent)}
+.dot{text-decoration:none}
 footer{border-top:1px solid var(--line);padding:26px 0 50px;color:var(--muted);font-size:11px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}footer a{color:var(--muted)}
 @media(max-width:900px){.grid,.more-projects,.notes-grid{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr;gap:12px}.kw{padding-top:0}.manifesto{grid-template-columns:1fr;gap:14px}}
 @media(max-width:620px){.grid,.more-projects,.notes-grid{grid-template-columns:1fr}.dot,.right span{display:none}}
 </style>
 </head>
 <body>
-<div class="wrap">
-<header><div class="brand">Lab</div><div class="right"><span>Notes · Projects · 2026</span><div class="burger"><i></i><i></i><i></i></div></div></header>
-<div class="crumb">HOME — <b>LAB</b></div>
+<div class="wrap" id="top">
+<header><div class="brand">Lab</div><div class="right"><span>Notes · Projects · 2026</span><button class="burger" id="burger" aria-label="Меню" aria-expanded="false" onclick="toggleMenu()"><i></i><i></i><i></i></button></div></header><nav class="menu" id="menu"><a href="#about">Обо мне</a><a href="#manifesto">Манифест</a><a href="#notes">Lab Notes</a><a href="#selected">Избранное</a><a href="#archive">Архив</a><a href="https://github.com/kidjinbruh-del">GitHub</a></nav>
+<div class="crumb"><a href="#top">HOME</a> — <b>LAB</b> · <a href="#notes">NOTES</a> · <a href="#selected">PROJECTS</a> · <a href="#about">ABOUT</a></div>
 <section class="hero">
 <h1>Networks <span>&amp; Local Data</span></h1>
 <p class="lede">Здесь я экспериментирую с сетями, ИИ и локальными данными. Всё, что работает, выкладываю в опенсорс.</p>
-<div class="dot">↓</div>
+<a class="dot" href="#about" aria-label="К разделу Обо мне">↓</a>
 </section>
 
-<section class="about">
+<section class="about" id="about">
 <div><div class="kicker">Обо мне / About</div><h2>Привет, я Пётр.</h2><p>Разработчик на Rust, Python и Kotlin. Специализируюсь на локальных (Local-first) решениях, сетевой безопасности и автоматизации. Делаю инструменты, которые работают локально и принадлежат тем, кто ими пользуется.</p></div>
 <div class="kw"><span>Rust</span><span>Python</span><span>Kotlin</span><span>Local-first</span><span>Network security</span><span>Automation</span></div>
 </section>
 
-<section class="manifesto"><div class="kicker">Манифест</div><p>Я не верю в облачные подписки и сбор данных. Я делаю инструменты, которые работают локально, быстро и принадлежат только вам. Здесь — мои эксперименты в этой области. Если что-то приживается, оно становится открытым кодом.</p></section>
+<section class="manifesto" id="manifesto"><div class="kicker">Манифест</div><p>Я не верю в облачные подписки и сбор данных. Я делаю инструменты, которые работают локально, быстро и принадлежат только вам. Здесь — мои эксперименты в этой области. Если что-то приживается, оно становится открытым кодом.</p></section>
 
-<section class="notes">
+<section class="notes" id="notes">
 <div class="section-head"><h2>Заметки / Lab notes</h2><small>из практики</small></div>
 <div class="notes-grid">
 <article class="note"><div class="date">Lab note · 01</div><h3>Как я парсил MikroTik без API</h3><p>stdlib, TLS, собственный BER-кодировщик и read-only доступ: когда SDK избыточен, а надёжность важнее.</p><a href="notes/mikrotik-without-api.html">Читать заметку →</a></article>
@@ -102,7 +109,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 50px;color:var(--muted);f
 </div>
 </section>
 
-<div class="section-head"><h2>Избранное / Selected</h2><small>04 проекта</small></div>
+<div class="section-head" id="selected"><h2>Избранное / Selected</h2><small>04 проекта</small></div>
 <main class="grid" id="featured">
 <article class="card"><div class="card-top"><span class="tag">Network</span><span class="status stable">Stable</span></div><img class="shot" src="images/shots/netpulse.png" alt="NetPulse — дашборд" loading="lazy"><div class="meta">LOCAL NOC</div><h3>NetPulse Monitor</h3><p>SNMP, L2-карта, парк ПК, IDS, REST API и Prometheus. Всё локально.</p><div class="badges"><i>Python</i><i>Rust</i><i>Prometheus</i><i>MikroTik API</i></div><a class="more" href="https://github.com/kidjinbruh-del/netpulse-monitor">Open repository →</a></article>
 <article class="card"><div class="card-top"><span class="tag">Diagnostics</span><span class="status tool">Tool</span></div><img class="shot" src="images/shots/network-doctor-health.png" alt="Network Doctor — Health Score" loading="lazy"><div class="meta">WI-FI / ROUTEROS</div><h3>Network Doctor</h3><p>Health Score, поиск причины «нет интернета», отчёты HTML/PDF.</p><div class="badges"><i>Python</i><i>customtkinter</i><i>RouterOS</i><i>Wi-Fi</i></div><a class="more" href="https://github.com/kidjinbruh-del/network-doctor">Open repository →</a></article>
@@ -110,7 +117,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 50px;color:var(--muted);f
 <article class="card"><div class="card-top"><span class="tag">Android</span><span class="status tool">Tool</span></div><img class="art a2" src="images/webview-preview.svg" alt="WebView Preview" loading="lazy"><div class="meta">LOCAL HTML</div><h3>WebView Preview</h3><p>Просмотр локальных HTML-страниц на телефоне: drag-and-drop, recent, dark theme.</p><div class="badges"><i>Kotlin</i><i>WebView</i><i>Offline</i></div><a class="more" href="https://github.com/kidjinbruh-del/webview-preview">Open repository →</a></article>
 </main>
 
-<div class="section-head"><h2>Все проекты / Archive</h2><small>ещё 14</small></div>
+<div class="section-head" id="archive"><h2>Все проекты / Archive</h2><small>ещё 14</small></div>
 <section class="more-projects" id="all">
 <article class="card"><div class="card-top"><span class="tag">Android</span><span class="status stable">Stable</span></div><img class="art a1" src="images/duet.svg" alt="Дуэт" loading="lazy"><div class="meta">TWO PHONES</div><h3>Дуэт</h3><p>Обмен задачами по TLS, приглашение duet://join/..., APK в Releases.</p><div class="badges"><i>Java</i><i>Android</i><i>TLS</i></div><a class="more" href="https://github.com/kidjinbruh-del/duet-android">Open repository →</a></article>
 <article class="card"><div class="card-top"><span class="tag">AI / Forensics</span><span class="status archived">Archived</span></div><img class="art a4" src="images/twitch.svg" alt="Twitch Aggregator" loading="lazy"><div class="meta">PAST EXPERIMENT</div><h3>Twitch Aggregator</h3><p>Архив чата, граф аудитории, поиск ферм просмотров и LLM-досье.</p><div class="badges"><i>Python</i><i>LLM</i><i>Twitch API</i></div><a class="more" href="https://github.com/kidjinbruh-del/twitch-aggregator">Open repository →</a></article>
@@ -132,6 +139,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 50px;color:var(--muted);f
 <footer><span>© 2026 Пётр / Lab</span><span><a href="https://github.com/kidjinbruh-del">GitHub</a> · <a href="llms.txt">llms.txt</a></span></footer>
 </div>
 <script>
+function toggleMenu(){var m=document.getElementById("menu"),b=document.getElementById("burger");var open=m.classList.toggle("open");b.setAttribute("aria-expanded",String(open));}
 function toggleAll(){var el=document.getElementById('all'),btn=document.getElementById('toggle');var open=el.classList.toggle('visible');btn.setAttribute('aria-expanded',String(open));btn.textContent=open?'Свернуть проекты':'Показать все проекты (14)';}
 </script>
 </body>
