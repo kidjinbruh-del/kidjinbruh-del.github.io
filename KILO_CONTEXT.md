@@ -189,3 +189,11 @@ $gh="$env:LOCALAPPDATA\Programs\GitHub CLI\gh.exe"
 & $gh api user --jq '{name,bio,blog,public_repos}'
 & $gh api repos/kidjinbruh-del/kidjinbruh-del --jq '{private,description,homepage}'
 ```
+
+
+## 12. IndexNow (Bing / Яндекс / Seznam / Naver)
+- Ключ: `indexnow-f83a0f279d284c1fbe1a7abc28357fe3.txt` в корне сайта (содержимое = ключ).
+- Скрипт: `indexnow_ping.py` — проверяет, что ключ опубликован, и POST-ит список URL на `https://api.indexnow.org/IndexNow`.
+- Запуск: `python indexnow_ping.py [optional-url ...]`; без аргументов пингует главную, llms.txt, KILO_CONTEXT.md и три страницы notes.
+- Google IndexNow не поддерживает — для него только GSC.
+- Новый ключ можно сгенерировать `python setup_indexnow.py` (создаст новый файл, старый удалить вручную).
