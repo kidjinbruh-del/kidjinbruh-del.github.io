@@ -205,3 +205,12 @@ $gh="$env:LOCALAPPDATA\Programs\GitHub CLI\gh.exe"
 - `BingSiteAuth.xml` — файл Bing Webmaster, проверен 200.
 - `yandex_157b8b8e0712b001.html` — файл Яндекс.Вебмастера, проверен 200.
 - Mail.ru — мета-тег/файл ещё не передан пользователем.
+
+
+## 14. Диагностика «AI не видит профиль» (04.12.2026)
+- GitHub Search API: `search/users?q=kidjinbruh-del` → 1 пользователь; `search/repositories?q=user:kidjinbruh-del` → 24 репозитория.
+- Прямой анонимный запрос `https://github.com/kidjinbruh-del` → 200, полный профиль и README.
+- DuckDuckGo уже показывает `kidjinbruh-del · GitHub` и репозитории — часть индексов видит.
+- Bing: `kidjinbruh-del github` → «There are no results»; `site:github.com/kidjinbruh-del` → мусорные результаты. Это основная причина, почему Bing-поддерживаемые AI не находят профиль.
+- Файлы подтверждения GSC/Bing/Яндекс и IndexNow загружены; пользователь должен нажать «Подтвердить» в кабинетах и отправить sitemap (нужен его доступ).
+- IndexNow вернул HTTP 202 для 6 URL, но мгновенная индексация не гарантирована.
