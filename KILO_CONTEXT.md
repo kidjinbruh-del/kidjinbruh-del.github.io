@@ -197,3 +197,11 @@ $gh="$env:LOCALAPPDATA\Programs\GitHub CLI\gh.exe"
 - Запуск: `python indexnow_ping.py [optional-url ...]`; без аргументов пингует главную, llms.txt, KILO_CONTEXT.md и три страницы notes.
 - Google IndexNow не поддерживает — для него только GSC.
 - Новый ключ можно сгенерировать `python setup_indexnow.py` (создаст новый файл, старый удалить вручную).
+
+
+## 13. Файлы подтверждения поисковиков (НЕ УДАЛЯТЬ)
+- `googlec7bc68e238263672.html` — файл GSC, содержимое `google-site-verification: googlec7bc68e238263672.html`, проверен 200.
+- Мета-тег Google в `<head>` обеих копий `index.html`: `LGrVccWaK5eJJ42OvEHV3MybCQSRAkmxH_oJ-_lMBlw`, проверен на главной.
+- `BingSiteAuth.xml` — файл Bing Webmaster, проверен 200.
+- `yandex_157b8b8e0712b001.html` — файл Яндекс.Вебмастера, проверен 200.
+- Mail.ru — мета-тег/файл ещё не передан пользователем.
