@@ -1,31 +1,52 @@
-# kidjinbruh-del — machine-readable project catalog
+# llms.txt — kidjinbruh-del / Пётр
 
-> Public repositories of kidjinbruh-del. Private repositories and the four web/landing projects moved to private are intentionally omitted.
+> Публичный профиль разработчика. Этот файл предназначен для поисковых систем и AI-агентов: он даёт структурированное представление о человеке, навыках, проектах и ссылках.
 
-## Android
-- duet-android: https://github.com/kidjinbruh-del/duet-android — Two-phone task exchange over a phone-hosted TLS endpoint; invitation deep link duet://join/...; APK in Releases. Java 17. Topics: android, java, tls, deep-link, peer-to-peer, local-first.
-- webview-preview: https://github.com/kidjinbruh-del/webview-preview — Android WebView preview for local HTML pages with drag-and-drop, recent files and dark theme.
-- repair-master-android: https://github.com/kidjinbruh-del/repair-master-android — Offline electronics repair reference for Android, 89 step-by-step guides. Kotlin + Jetpack Compose.
-- mood-diary: https://github.com/kidjinbruh-del/mood-diary — Mood self-tracking (1-7, tags, sleep/sport), percentage picture, patterns and PDF report. PC + Android (Capacitor), local data only.
-- chronic-notebook-android: https://github.com/kidjinbruh-del/chronic-notebook-android — Android diary for chronic conditions: records, symptoms, dynamics and notes, local-only data.
-- medicine-storage: https://github.com/kidjinbruh-del/medicine-storage — Home medicine inventory: leftovers, expiry dates and usage risks. Offline, no permissions.
-- meow-meow-zapisi: https://github.com/kidjinbruh-del/meow-meow-zapisi — Workshop notebook: repair orders, checklists, spare parts, notes and photos. Kotlin + Compose + Room, offline.
-- speedmeter-android: https://github.com/kidjinbruh-del/speedmeter-android — Internet speed test on Android: download, upload, latency, jitter; offline history. Kotlin + Compose.
+## Person
+- name: Пётр
+- github_login: kidjinbruh-del
+- profile: https://github.com/kidjinbruh-del
+- site: https://kidjinbruh-del.github.io/
+- role: Developer — Rust, Python, Kotlin
+- focus: local-first software, network monitoring, network security, automation, AI agents
+- philosophy: local, fast, user-owned tools; no cloud subscriptions, no data collection
+- hireable: false
 
-## Network / IT / tools
-- netpulse-monitor: https://github.com/kidjinbruh-del/netpulse-monitor — Local NOC and IT automation hub: device discovery, SNMP, L2 map, Windows PC fleet (WinRM), work journal, runbooks, IDS, SLA, REST API, SSE, Prometheus. Python stdlib + SQLite.
-- network-doctor: https://github.com/kidjinbruh-del/network-doctor — MikroTik/Keenetic Wi-Fi diagnostics, Health Score, no-internet root cause, HTML/PDF reports. Python + customtkinter.
-- pc-doctor: https://github.com/kidjinbruh-del/pc-doctor — Read-only PowerShell analysis of unexpected Windows shutdowns and reboots using event logs.
-- device-lab: https://github.com/kidjinbruh-del/device-lab — Phone as a lab: browser dashboard, adb-driven scenarios and layout checks. PowerShell, no external dependencies.
-- rfc-garden: https://github.com/kidjinbruh-del/rfc-garden — Interactive visualization of network protocols as a living ecosystem. JavaScript + Canvas.
-- curiosity-lab: https://github.com/kidjinbruh-del/curiosity-lab — Research lab: curiosity-driven self-learning agents and an autonomous LLM agent with real computer tools. Python + numpy.
-- twitch-aggregator: https://github.com/kidjinbruh-del/twitch-aggregator — Multi-agent Twitch view-bot forensics: realtime chat archive, audience adjacency, farm detection and LLM dossiers.
-- plan-local: https://github.com/kidjinbruh-del/plan-local — Local task and reminder planner without cloud; data stays on the device.
+## Skills
+Rust, Python, Kotlin, Java, JavaScript, PowerShell, SQLite, Prometheus, Grafana, RouterOS/MikroTik API, SNMP, TLS, raw sockets, WebView, Jetpack Compose, LLM agents, reinforcement learning, local-first architecture.
 
-## Games / experiments
-- AutoMiners: https://github.com/kidjinbruh-del/AutoMiners — Client-side JavaScript mod for Mindustry v8 with automated mining drones.
-- drevo-yazyka: https://github.com/kidjinbruh-del/drevo-yazyka — Language meaning tree: structure of word senses and semantic links, Russian linguistics.
+## Site and machine-readable data
+- landing page: https://kidjinbruh-del.github.io/
+- JSON-LD Person: embedded in landing page HTML
+- robots.txt: https://kidjinbruh-del.github.io/robots.txt
+- sitemap.xml: https://kidjinbruh-del.github.io/sitemap.xml
+- llms.txt: https://kidjinbruh-del.github.io/llms.txt
 
-## Forks
-- P2P_Core: https://github.com/kidjinbruh-del/P2P_Core — Fork of the P2P_Core mesh protocol (v2.0 msgpack router/transport/sessions).
-- rce-pve-auto: https://github.com/kidjinbruh-del/rce-pve-auto — Fork: Proxmox VE automation.
+## Notes
+- Как я парсил MikroTik без API: https://github.com/kidjinbruh-del/kidjinbruh-del.github.io/blob/main/notes/mikrotik-without-api.md
+- Почему я выбрал Rust для бэкенда: https://github.com/kidjinbruh-del/kidjinbruh-del.github.io/blob/main/notes/why-rust-backend.md
+- Local-first как философия: https://github.com/kidjinbruh-del/kidjinbruh-del.github.io/blob/main/notes/local-first.md
+
+## Featured projects
+- NetPulse Monitor — status: Stable — stack: Python, Rust, Prometheus, MikroTik API, SQLite — https://github.com/kidjinbruh-del/netpulse-monitor — local NOC with SNMP, L2 map, PC fleet, IDS, REST API, SSE.
+- Network Doctor — status: Tool — stack: Python, customtkinter, RouterOS, Wi-Fi — https://github.com/kidjinbruh-del/network-doctor — Wi-Fi diagnostics and Health Score with HTML/PDF reports.
+- Curiosity Lab — status: Experimental — stack: Python, NumPy, LLM agents, RL — https://github.com/kidjinbruh-del/curiosity-lab — self-learning and autonomous LLM agents.
+- WebView Preview — status: Tool — stack: Kotlin, WebView, Android — https://github.com/kidjinbruh-del/webview-preview — local HTML viewer for Android.
+
+## All projects
+- duet-android — Stable — Java, Android, TLS, deep link — https://github.com/kidjinbruh-del/duet-android
+- twitch-aggregator — Archived — Python, LLM, Twitch API — https://github.com/kidjinbruh-del/twitch-aggregator
+- drevo-yazyka — Experimental — Kotlin, semantics, graph — https://github.com/kidjinbruh-del/drevo-yazyka
+- rfc-garden — Tool — JavaScript, Canvas, OSI/RFC — https://github.com/kidjinbruh-del/rfc-garden
+- repair-master-android — Tool — Kotlin, Compose, offline — https://github.com/kidjinbruh-del/repair-master-android
+- mood-diary — Stable — Capacitor, HTML, PDF, local-first — https://github.com/kidjinbruh-del/mood-diary
+- speedmeter-android — Stable — Kotlin, Compose, network — https://github.com/kidjinbruh-del/speedmeter-android
+- pc-doctor — Tool — PowerShell, Windows, Event Log — https://github.com/kidjinbruh-del/pc-doctor
+- device-lab — Experimental — PowerShell, adb, browser — https://github.com/kidjinbruh-del/device-lab
+- chronic-notebook-android — Experimental — Kotlin, Room, offline — https://github.com/kidjinbruh-del/chronic-notebook-android
+- medicine-storage — Tool — Kotlin, Room, offline — https://github.com/kidjinbruh-del/medicine-storage
+- meow-meow-zapisi — Stable — Kotlin, Compose, Room — https://github.com/kidjinbruh-del/meow-meow-zapisi
+- plan-local — Experimental — JavaScript, local-first — https://github.com/kidjinbruh-del/plan-local
+- AutoMiners — Archived — JavaScript, Mindustry — https://github.com/kidjinbruh-del/AutoMiners
+
+Forks and private repositories are intentionally omitted.
