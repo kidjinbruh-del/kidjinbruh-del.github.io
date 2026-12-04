@@ -49,7 +49,3 @@
 | [AutoMiners](https://github.com/kidjinbruh-del/AutoMiners) | Archived | JavaScript, Mindustry |
 
 Форки и приватные репозитории в каталог не включены.
-
-## Для поисковиков и AI
-
-Профиль публичный; каталог репозиториев, стек, статусы и заметки продублированы в [llms.txt](llms.txt) и в структурированных данных сайта (JSON-LD `Person`). Сайт отдаёт `robots.txt` и `sitemap.xml`, AI-краулеры разрешены явно.
