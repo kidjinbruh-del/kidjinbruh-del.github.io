@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Local-first: почему данные должны оставаться у вас — Lab</title><meta name="description" content="Local-first: почему данные должны оставаться у вас — lab note by Пётр / kidjinbruh-del">
+<style>body{margin:0;background:#08080b;color:#f4f2f8;font:16px/1.7 Inter,Arial,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:40px 24px 90px}a{color:#b9a2f7;text-decoration:none}
+.back{font-size:10px;letter-spacing:.18em;text-transform:uppercase}
+h1{font-size:clamp(32px,5vw,54px);line-height:1.1;letter-spacing:-.03em;margin:34px 0 20px}
+h2{font-size:22px;margin-top:34px}p,li{color:#b9b4c4}ul{padding-left:22px}li{margin:8px 0}
+.back{display:inline-block;margin-bottom:20px;border:1px solid #2d2938;padding:8px 14px;border-radius:999px}
+</style></head><body><div class="wrap">
+<a class="back" href="/">← Назад в Lab</a>
+<h1>Local-first: почему данные должны оставаться у вас</h1>
+<p>Я не верю в облачные подписки и сбор данных. Инструмент должен работать локально, быстро и принадлежать только тому, кто им пользуется.</p>
+<p>На практике это значит:</p>
+<ul>
+<li>SQLite вместо сервера — если только реально не нужен кластер;</li>
+<li>секреты в <code>.env<code> и DPAPI там, где это возможно, а не в облачном хранилище;</li>
+<li>никакой телеметрии из приложения наружу;</li>
+<li>экспорт и бэкап — понятные файлы, которые можно проверить вручную.</li>
+</ul>
+<p>Local-first — не отрицание сети. Это когда сеть подключается по вашему решению, а не по условиям подписки. Поэтому в моих проектах сетевые функции включаются отдельно и хорошо объяснимы.</p>
+</div></body></html>

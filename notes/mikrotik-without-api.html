@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Как я парсил MikroTik без API — Lab</title><meta name="description" content="Как я парсил MikroTik без API — lab note by Пётр / kidjinbruh-del">
+<style>body{margin:0;background:#08080b;color:#f4f2f8;font:16px/1.7 Inter,Arial,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:40px 24px 90px}a{color:#b9a2f7;text-decoration:none}
+.back{font-size:10px;letter-spacing:.18em;text-transform:uppercase}
+h1{font-size:clamp(32px,5vw,54px);line-height:1.1;letter-spacing:-.03em;margin:34px 0 20px}
+h2{font-size:22px;margin-top:34px}p,li{color:#b9b4c4}ul{padding-left:22px}li{margin:8px 0}
+.back{display:inline-block;margin-bottom:20px;border:1px solid #2d2938;padding:8px 14px;border-radius:999px}
+</style></head><body><div class="wrap">
+<a class="back" href="/">← Назад в Lab</a>
+<h1>Как я парсил MikroTik без API</h1>
+<p>RouterOS отдаёт данные через REST (v7) и API-SSL (v6/7), но иногда нужен только быстрый read-only опрос без зависимостей. В NetPulse я пошёл через stdlib: <code>http.client<code>/<code>ssl<code> для REST и собственный BER-кодировщик для API-SSL.</p>
+<p>Что важно:</p>
+<ul>
+<li>сертификат проверяется всегда, даже на локальном стенде;</li>
+<li>у пользователя только read-only права, никаких write/policy-команд;</li>
+<li>при отказе запроса остаётся последнее успешное значение, нули не подменяются;</li>
+<li>ответ ограничен по размеру, а параллельных опросов не больше четырёх.</li>
+</ul>
+<p>Вывод: для десятков устройств stdlib-клиент проще и надёжнее, чем тянуть полноценный SDK. Код — в <code>netpulse/routeros.py<code> и <code>netpulse/mikrotik.py<code>.</p>
+</div></body></html>
