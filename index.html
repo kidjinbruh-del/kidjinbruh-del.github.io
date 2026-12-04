@@ -3,17 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Projects &amp; Tools Intel — kidjinbruh-del</title>
-<meta name="description" content="Пётр — разработчик на Rust, Python и Kotlin. Локальные (Local-first) решения, сетевая безопасность и автоматизация. Проекты: NetPulse, Network Doctor, Android-приложения и AI-эксперименты.">
+<title>Lab — заметки и проекты kidjinbruh-del</title>
+<meta name="description" content="Моя лаборатория: заметки об инженерии, локальные инструменты, сетевые утилиты и AI-эксперименты. Rust, Python, Kotlin, local-first.">
 <link rel="canonical" href="https://kidjinbruh-del.github.io/">
 <script type="application/ld+json">
 {
   "@context":"https://schema.org","@type":"Person","name":"Пётр",
   "alternateName":"kidjinbruh-del","url":"https://github.com/kidjinbruh-del",
   "sameAs":["https://github.com/kidjinbruh-del","https://kidjinbruh-del.github.io/"],
-  "jobTitle":"Разработчик Rust / Python / Kotlin",
-  "description":"Разработчик локальных (Local-first) решений, сетевой безопасности и автоматизации.",
-  "knowsAbout":["Rust","Python","Kotlin","Java","PowerShell","Network security","SNMP","AI agents","Local-first software"]
+  "description":"Разработчик локальных инструментов, сетевых утилит и AI-экспериментов. Local-first, Rust, Python, Kotlin."
 }
 </script>
 <style>
@@ -22,31 +20,48 @@
 body{margin:0;background:var(--bg);color:var(--fg);font-family:Inter,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
 .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
 header{display:flex;align-items:center;justify-content:space-between;padding:26px 0 18px;border-bottom:1px solid var(--line)}
-.brand{font-size:11px;font-weight:800;letter-spacing:.22em;text-transform:uppercase}
+.brand{font-size:12px;font-weight:850;letter-spacing:.28em;text-transform:uppercase;color:var(--accent)}
 .right{display:flex;align-items:center;gap:22px;font-size:10px;letter-spacing:.18em;color:var(--muted);text-transform:uppercase}
 .burger{width:18px;height:12px;display:flex;flex-direction:column;justify-content:space-between}.burger i{height:1px;background:var(--fg);display:block;width:100%}
 .crumb{margin:34px 0 20px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}.crumb b{color:var(--fg)}
 .hero{position:relative;padding:18px 0 54px;border-bottom:1px solid var(--line)}
 h1{font-size:clamp(44px,7.4vw,96px);line-height:.96;letter-spacing:-.045em;font-weight:800;text-transform:uppercase;margin:0}
-h1 span{display:block;color:var(--accent)}.lede{max-width:560px;margin-top:26px;font-size:15px;line-height:1.7;color:var(--muted)}
+h1 span{display:block;color:var(--accent)}
+.lede{max-width:640px;margin-top:26px;font-size:15px;line-height:1.75;color:var(--muted)}
 .dot{position:absolute;right:0;bottom:44px;width:46px;height:46px;border:1px solid #35323f;border-radius:50%;display:grid;place-items:center;color:var(--accent);font-size:18px}
-.about{display:grid;grid-template-columns:1.4fr .8fr;gap:40px;padding:50px 0 56px;border-bottom:1px solid var(--line)}
+.about{display:grid;grid-template-columns:1.4fr .8fr;gap:40px;padding:50px 0 46px;border-bottom:1px solid var(--line)}
 .kicker{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--accent);margin-bottom:18px}
 .about h2{font-size:clamp(26px,3.4vw,42px);line-height:1.2;letter-spacing:-.03em;margin:0 0 18px;font-weight:750}
 .about p{color:var(--muted);font-size:15px;line-height:1.75;margin:0}
 .kw{display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start;padding-top:24px}
 .kw span{font-size:10px;letter-spacing:.12em;text-transform:uppercase;border:1px solid #2d2938;color:#c5b8e6;padding:7px 11px;border-radius:999px;background:#13111a}
+.manifesto{padding:46px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:160px 1fr;gap:30px}
+.manifesto .kicker{margin:0}.manifesto p{font-size:18px;line-height:1.65;max-width:760px;margin:0;color:#cfc9da}
+.notes{padding:48px 0;border-bottom:1px solid var(--line)}
+.notes-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:20px}
+.note{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:22px;min-height:210px;display:flex;flex-direction:column}
+.note .date{font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.note h3{font-size:17px;line-height:1.35;margin:14px 0 10px;text-transform:uppercase;font-weight:750}
+.note p{font-size:12.5px;line-height:1.65;color:var(--muted);margin:0 0 18px;flex:1}
+.note a{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);text-decoration:none}.note a:hover{text-decoration:underline}
 .section-head{display:flex;justify-content:space-between;align-items:baseline;margin:54px 0 20px}
 .section-head h2{font-size:12px;letter-spacing:.24em;text-transform:uppercase;margin:0;font-weight:700}
 .section-head small{font-size:10px;letter-spacing:.18em;color:var(--muted);text-transform:uppercase}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:12px;display:flex;flex-direction:column;min-height:470px;transition:border-color .25s,transform .25s}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:12px;display:flex;flex-direction:column;min-height:490px;transition:border-color .25s,transform .25s}
 .card:hover{border-color:#3a3449;transform:translateY(-3px)}
-.tag{align-self:flex-start;font-size:9px;letter-spacing:.16em;text-transform:uppercase;border:1px solid #302b3c;border-radius:999px;padding:5px 10px;color:#c9bde8;background:#16141c;margin:2px 2px 12px}
+.card-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:2px 2px 12px}
+.tag{font-size:9px;letter-spacing:.16em;text-transform:uppercase;border:1px solid #302b3c;border-radius:999px;padding:5px 10px;color:#c9bde8;background:#16141c}
+.status{font-size:9px;letter-spacing:.12em;text-transform:uppercase;padding:4px 8px;border-radius:3px;white-space:nowrap}
+.status.stable{color:#9fd6b0;border:1px solid #2c4a38;background:#122018}
+.status.experimental{color:#cbb8ff;border:1px solid #443268;background:#191327}
+.status.archived{color:#9b98a4;border:1px solid #32313a;background:#17171c}
+.status.tool{color:#9fc7f0;border:1px solid #2d4360;background:#121b28}
 .art,.shot{display:block;width:100%;height:178px;object-fit:cover;border-radius:4px;background:#0c0c11}
-.art.a1{background:radial-gradient(circle at 65% 35%,rgba(185,162,247,.3),transparent 60%)}
 .art.a2{background:repeating-linear-gradient(115deg,rgba(255,255,255,.05) 0 2px,transparent 2px 16px),radial-gradient(circle at 50% 50%,rgba(124,107,176,.3),transparent 60%)}
 .art.a3{background:conic-gradient(from 30deg at 50% 50%,rgba(124,107,176,.35),transparent 25%,rgba(185,162,247,.3),transparent 70%)}
+.art.a4{background:radial-gradient(ellipse at 50% 120%,rgba(124,107,176,.45),transparent 60%)}
+.art.a5{background:repeating-radial-gradient(circle at 50% 50%,transparent 0 18px,rgba(185,162,247,.12) 19px 20px)}
 .meta{margin:16px 2px 9px;font-size:9px;letter-spacing:.17em;text-transform:uppercase;color:var(--muted)}
 .card h3{font-size:15px;line-height:1.35;text-transform:uppercase;margin:0 2px 10px;font-weight:750}
 .card p{font-size:12.5px;line-height:1.6;color:var(--muted);margin:0 2px 14px;flex:1}
@@ -57,53 +72,64 @@ h1 span{display:block;color:var(--accent)}.lede{max-width:560px;margin-top:26px;
 .toggle{display:block;margin:28px auto 80px;background:transparent;color:var(--accent);border:1px solid #37303f;border-radius:999px;padding:13px 26px;font:inherit;font-size:10px;letter-spacing:.18em;text-transform:uppercase;cursor:pointer}
 .toggle:hover{border-color:var(--accent)}
 footer{border-top:1px solid var(--line);padding:26px 0 50px;color:var(--muted);font-size:11px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}footer a{color:var(--muted)}
-@media(max-width:900px){.grid,.more-projects{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr;gap:12px}.kw{padding-top:0}}
-@media(max-width:620px){.grid,.more-projects{grid-template-columns:1fr}.dot,.right span{display:none}}
+@media(max-width:900px){.grid,.more-projects,.notes-grid{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr;gap:12px}.kw{padding-top:0}.manifesto{grid-template-columns:1fr;gap:14px}}
+@media(max-width:620px){.grid,.more-projects,.notes-grid{grid-template-columns:1fr}.dot,.right span{display:none}}
 </style>
 </head>
 <body>
 <div class="wrap">
-<header><div class="brand">Software Archive</div><div class="right"><span>Profile · 2026</span><div class="burger"><i></i><i></i><i></i></div></div></header>
-<div class="crumb">HOME — <b>PROJECTS</b></div>
+<header><div class="brand">Lab</div><div class="right"><span>Notes · Projects · 2026</span><div class="burger"><i></i><i></i><i></i></div></div></header>
+<div class="crumb">HOME — <b>LAB</b></div>
 <section class="hero">
-<h1>Projects <span>&amp; Tools Intel</span></h1>
-<p class="lede">Локальные инструменты, Android-приложения, сетевые утилиты и AI-эксперименты из репозиториев kidjinbruh-del. Без облака, без агентов на устройствах.</p>
+<h1>Networks <span>&amp; Local Data</span></h1>
+<p class="lede">Здесь я экспериментирую с сетями, ИИ и локальными данными. Всё, что работает, выкладываю в опенсорс.</p>
 <div class="dot">↓</div>
 </section>
 
 <section class="about">
-<div><div class="kicker">Обо мне / About</div><h2>Привет, я Пётр.</h2><p>Разработчик на Rust, Python и Kotlin. Специализируюсь на локальных (Local-first) решениях, сетевой безопасности и автоматизации. Ищу интересные проекты/работу.</p></div>
-<div class="kw"><span>Rust</span><span>Python</span><span>Kotlin</span><span>Local-first</span><span>Network security</span><span>Automation</span><span>Open to work</span></div>
+<div><div class="kicker">Обо мне / About</div><h2>Привет, я Пётр.</h2><p>Разработчик на Rust, Python и Kotlin. Специализируюсь на локальных (Local-first) решениях, сетевой безопасности и автоматизации. Делаю инструменты, которые работают локально и принадлежат тем, кто ими пользуется.</p></div>
+<div class="kw"><span>Rust</span><span>Python</span><span>Kotlin</span><span>Local-first</span><span>Network security</span><span>Automation</span></div>
+</section>
+
+<section class="manifesto"><div class="kicker">Манифест</div><p>Я не верю в облачные подписки и сбор данных. Я делаю инструменты, которые работают локально, быстро и принадлежат только вам. Здесь — мои эксперименты в этой области. Если что-то приживается, оно становится открытым кодом.</p></section>
+
+<section class="notes">
+<div class="section-head"><h2>Заметки / Lab notes</h2><small>из практики</small></div>
+<div class="notes-grid">
+<article class="note"><div class="date">Lab note · 01</div><h3>Как я парсил MikroTik без API</h3><p>stdlib, TLS, собственный BER-кодировщик и read-only доступ: когда SDK избыточен, а надёжность важнее.</p><a href="https://github.com/kidjinbruh-del/kidjinbruh-del.github.io/blob/main/notes/mikrotik-without-api.md">Читать заметку →</a></article>
+<article class="note"><div class="date">Lab note · 02</div><h3>Почему я выбрал Rust для бэкенда</h3><p>Не ради скорости, а ради предсказуемого конечного автомата: IPC-кадры, handshake, лимит пиров и heartbeat.</p><a href="https://github.com/kidjinbruh-del/kidjinbruh-del.github.io/blob/main/notes/why-rust-backend.md">Читать заметку →</a></article>
+<article class="note"><div class="date">Lab note · 03</div><h3>Local-first как философия</h3><p>SQLite вместо сервера, секреты локально, никакой телеметрии наружу. Сеть подключается по вашему решению.</p><a href="https://github.com/kidjinbruh-del/kidjinbruh-del.github.io/blob/main/notes/local-first.md">Читать заметку →</a></article>
+</div>
 </section>
 
 <div class="section-head"><h2>Избранное / Selected</h2><small>04 проекта</small></div>
 <main class="grid" id="featured">
-<article class="card"><div class="tag">Network</div><img class="shot" src="images/shots/netpulse.png" alt="NetPulse — дашборд" loading="lazy"><div class="meta">RUS 2026 · FLAGSHIP</div><h3>NetPulse Monitor</h3><p>Локальный NOC: SNMP, L2-карта, парк ПК, IDS, журнал работ, REST API и Prometheus.</p><div class="badges"><i>Python</i><i>Rust</i><i>Prometheus</i><i>MikroTik API</i><i>SQLite</i></div><a class="more" href="https://github.com/kidjinbruh-del/netpulse-monitor">Open repository →</a></article>
-<article class="card"><div class="tag">Network</div><img class="shot" src="images/shots/network-doctor-health.png" alt="Network Doctor — Health Score" loading="lazy"><div class="meta">RUS 2026 · DIAGNOSTICS</div><h3>Network Doctor</h3><p>Диагностика MikroTik и Keenetic, Health Score, поиск причины «нет интернета», HTML/PDF.</p><div class="badges"><i>Python</i><i>customtkinter</i><i>RouterOS</i><i>Wi-Fi</i><i>PDF</i></div><a class="more" href="https://github.com/kidjinbruh-del/network-doctor">Open repository →</a></article>
-<article class="card"><div class="tag">AI / Research</div><img class="art a3" src="images/curiosity.svg" alt="Curiosity Lab" loading="lazy"><div class="meta">RUS 2026 · EXPERIMENT</div><h3>Curiosity Lab</h3><p>Self-learning агенты на numpy и автономный LLM-агент с реальными инструментами.</p><div class="badges"><i>Python</i><i>NumPy</i><i>LLM agents</i><i>RL</i></div><a class="more" href="https://github.com/kidjinbruh-del/curiosity-lab">Open repository →</a></article>
-<article class="card"><div class="tag">Android</div><img class="art a2" src="images/webview-preview.svg" alt="WebView Preview" loading="lazy"><div class="meta">RUS 2026 · WEBVIEW</div><h3>WebView Preview</h3><p>Просмотр локальных HTML-страниц на телефоне: drag-and-drop, recent files, dark theme.</p><div class="badges"><i>Kotlin</i><i>WebView</i><i>Android</i><i>Offline</i></div><a class="more" href="https://github.com/kidjinbruh-del/webview-preview">Open repository →</a></article>
+<article class="card"><div class="card-top"><span class="tag">Network</span><span class="status stable">Stable</span></div><img class="shot" src="images/shots/netpulse.png" alt="NetPulse — дашборд" loading="lazy"><div class="meta">LOCAL NOC</div><h3>NetPulse Monitor</h3><p>SNMP, L2-карта, парк ПК, IDS, REST API и Prometheus. Всё локально.</p><div class="badges"><i>Python</i><i>Rust</i><i>Prometheus</i><i>MikroTik API</i></div><a class="more" href="https://github.com/kidjinbruh-del/netpulse-monitor">Open repository →</a></article>
+<article class="card"><div class="card-top"><span class="tag">Diagnostics</span><span class="status tool">Tool</span></div><img class="shot" src="images/shots/network-doctor-health.png" alt="Network Doctor — Health Score" loading="lazy"><div class="meta">WI-FI / ROUTEROS</div><h3>Network Doctor</h3><p>Health Score, поиск причины «нет интернета», отчёты HTML/PDF.</p><div class="badges"><i>Python</i><i>customtkinter</i><i>RouterOS</i><i>Wi-Fi</i></div><a class="more" href="https://github.com/kidjinbruh-del/network-doctor">Open repository →</a></article>
+<article class="card"><div class="card-top"><span class="tag">AI / Research</span><span class="status experimental">Experimental</span></div><img class="art a3" src="images/curiosity.svg" alt="Curiosity Lab" loading="lazy"><div class="meta">LAB EXPERIMENT</div><h3>Curiosity Lab</h3><p>Self-learning агенты на numpy и автономный LLM-агент с инструментами.</p><div class="badges"><i>Python</i><i>NumPy</i><i>LLM agents</i><i>RL</i></div><a class="more" href="https://github.com/kidjinbruh-del/curiosity-lab">Open repository →</a></article>
+<article class="card"><div class="card-top"><span class="tag">Android</span><span class="status tool">Tool</span></div><img class="art a2" src="images/webview-preview.svg" alt="WebView Preview" loading="lazy"><div class="meta">LOCAL HTML</div><h3>WebView Preview</h3><p>Просмотр локальных HTML-страниц на телефоне: drag-and-drop, recent, dark theme.</p><div class="badges"><i>Kotlin</i><i>WebView</i><i>Offline</i></div><a class="more" href="https://github.com/kidjinbruh-del/webview-preview">Open repository →</a></article>
 </main>
 
 <div class="section-head"><h2>Все проекты / Archive</h2><small>ещё 14</small></div>
 <section class="more-projects" id="all">
-<article class="card"><div class="tag">Android</div><img class="shot" src="images/shots/netpulse.png" alt="NetPulse" loading="lazy"><div class="meta">RUS 2026 · RELEASE</div><h3>Дуэт</h3><p>Обмен задачами между двумя телефонами по TLS. Приглашение duet://join/... и APK в Releases.</p><div class="badges"><i>Java</i><i>Android</i><i>TLS</i><i>Deep link</i></div><a class="more" href="https://github.com/kidjinbruh-del/duet-android">Open repository →</a></article>
-<article class="card"><div class="tag">AI / Forensics</div><img class="art a4" src="images/twitch.svg" alt="Twitch Aggregator" loading="lazy"><div class="meta">RUS 2026 · MULTI-AGENT</div><h3>Twitch Aggregator</h3><p>Архив чата, граф аудитории, поиск ферм просмотров и LLM-досье.</p><div class="badges"><i>Python</i><i>LLM</i><i>Twitch API</i></div><a class="more" href="https://github.com/kidjinbruh-del/twitch-aggregator">Open repository →</a></article>
-<article class="card"><div class="tag">Knowledge</div><img class="art a6" src="images/drevo-yazyka.svg" alt="Drevo Yazyka" loading="lazy"><div class="meta">RUS 2026 · LINGUISTICS</div><h3>Drevo Yazyka</h3><p>Структура значений и смысловых связей слов: семантическое дерево языка.</p><div class="badges"><i>Kotlin</i><i>Semantics</i><i>Graph</i></div><a class="more" href="https://github.com/kidjinbruh-del/drevo-yazyka">Open repository →</a></article>
-<article class="card"><div class="tag">Education</div><img class="art a3" src="images/rfc-garden.svg" alt="RFC Garden" loading="lazy"><div class="meta">RUS 2026 · VISUALIZATION</div><h3>RFC Garden</h3><p>Интерактивный сад сетевых протоколов — живая визуализация OSI и RFC.</p><div class="badges"><i>JavaScript</i><i>Canvas</i><i>OSI</i></div><a class="more" href="https://github.com/kidjinbruh-del/rfc-garden">Open repository →</a></article>
-<article class="card"><div class="tag">Android</div><img class="art a1" src="images/repair-master.svg" alt="Мастер по ремонту" loading="lazy"><div class="meta">RUS 2026 · OFFLINE</div><h3>Мастер по ремонту</h3><p>Офлайн-справочник по ремонту электроники: 89 пошаговых инструкций.</p><div class="badges"><i>Kotlin</i><i>Compose</i><i>Offline</i></div><a class="more" href="https://github.com/kidjinbruh-del/repair-master-android">Open repository →</a></article>
-<article class="card"><div class="tag">Android</div><img class="shot" src="images/shots/mood.png" alt="Mood Diary" loading="lazy"><div class="meta">RUS 2026 · WELLNESS</div><h3>Mood Diary</h3><p>Дневник настроения с оценкой 1–7, паттернами и PDF-отчётом.</p><div class="badges"><i>Capacitor</i><i>HTML</i><i>PDF</i><i>Local-first</i></div><a class="more" href="https://github.com/kidjinbruh-del/mood-diary">Open repository →</a></article>
-<article class="card"><div class="tag">Android</div><img class="shot" src="images/shots/speedmeter.png" alt="Speedmeter" loading="lazy"><div class="meta">RUS 2026 · SPEEDTEST</div><h3>Speedmeter</h3><p>Скорость интернета: download, upload, latency, jitter и офлайн-история.</p><div class="badges"><i>Kotlin</i><i>Compose</i><i>Network</i></div><a class="more" href="https://github.com/kidjinbruh-del/speedmeter-android">Open repository →</a></article>
-<article class="card"><div class="tag">Tools</div><img class="art a5" src="images/pc-doctor.svg" alt="PC Doctor" loading="lazy"><div class="meta">RUS 2026 · WINDOWS</div><h3>PC Doctor</h3><p>Разбор аварийных выключений ПК по журналам Windows. Только чтение.</p><div class="badges"><i>PowerShell</i><i>Windows</i><i>Event Log</i></div><a class="more" href="https://github.com/kidjinbruh-del/pc-doctor">Open repository →</a></article>
-<article class="card"><div class="tag">Tools</div><img class="art a6" src="images/device-lab.svg" alt="Device Lab" loading="lazy"><div class="meta">RUS 2026 · ADB</div><h3>Device Lab</h3><p>Телефон как лаборатория: веб-панель, сценарии через adb и проверки вёрстки.</p><div class="badges"><i>PowerShell</i><i>adb</i><i>Browser</i></div><a class="more" href="https://github.com/kidjinbruh-del/device-lab">Open repository →</a></article>
-<article class="card"><div class="tag">Android</div><img class="art a1" src="images/chronic-notebook-android.svg" alt="Chronic Notebook" loading="lazy"><div class="meta">RUS 2026 · HEALTH</div><h3>Chronic Notebook</h3><p>Дневник хронических состояний: записи, симптомы, динамика.</p><div class="badges"><i>Kotlin</i><i>Room</i><i>Offline</i></div><a class="more" href="https://github.com/kidjinbruh-del/chronic-notebook-android">Open repository →</a></article>
-<article class="card"><div class="tag">Android</div><img class="art a2" src="images/medicine-storage.svg" alt="Medicine Storage" loading="lazy"><div class="meta">RUS 2026 · INVENTORY</div><h3>Medicine Storage</h3><p>Учёт остатков лекарств, сроков годности и рисков. Офлайн.</p><div class="badges"><i>Kotlin</i><i>Room</i><i>Offline</i></div><a class="more" href="https://github.com/kidjinbruh-del/medicine-storage">Open repository →</a></article>
-<article class="card"><div class="tag">Android</div><img class="art a3" src="images/meow-meow-zapisi.svg" alt="Meow Meow Zapisi" loading="lazy"><div class="meta">RUS 2026 · WORKSHOP</div><h3>Meow Meow Zapisi</h3><p>Мастерская: заказы, чек-листы, запчасти, заметки и фото.</p><div class="badges"><i>Kotlin</i><i>Compose</i><i>Room</i></div><a class="more" href="https://github.com/kidjinbruh-del/meow-meow-zapisi">Open repository →</a></article>
-<article class="card"><div class="tag">Tools</div><img class="art a4" src="images/plan-local.svg" alt="Plan Local" loading="lazy"><div class="meta">RUS 2026 · PLANNER</div><h3>Plan Local</h3><p>Локальный планировщик задач и напоминаний без облака.</p><div class="badges"><i>JavaScript</i><i>Local-first</i></div><a class="more" href="https://github.com/kidjinbruh-del/plan-local">Open repository →</a></article>
-<article class="card"><div class="tag">Game</div><img class="art a5" src="images/autominers.svg" alt="AutoMiners" loading="lazy"><div class="meta">RUS 2026 · MOD</div><h3>AutoMiners</h3><p>Клиентский JS-мод для Mindustry v8 с автоматическими дронами.</p><div class="badges"><i>JavaScript</i><i>Mindustry</i></div><a class="more" href="https://github.com/kidjinbruh-del/AutoMiners">Open repository →</a></article>
+<article class="card"><div class="card-top"><span class="tag">Android</span><span class="status stable">Stable</span></div><img class="art a1" src="images/duet.svg" alt="Дуэт" loading="lazy"><div class="meta">TWO PHONES</div><h3>Дуэт</h3><p>Обмен задачами по TLS, приглашение duet://join/..., APK в Releases.</p><div class="badges"><i>Java</i><i>Android</i><i>TLS</i></div><a class="more" href="https://github.com/kidjinbruh-del/duet-android">Open repository →</a></article>
+<article class="card"><div class="card-top"><span class="tag">AI / Forensics</span><span class="status archived">Archived</span></div><img class="art a4" src="images/twitch.svg" alt="Twitch Aggregator" loading="lazy"><div class="meta">PAST EXPERIMENT</div><h3>Twitch Aggregator</h3><p>Архив чата, граф аудитории, поиск ферм просмотров и LLM-досье.</p><div class="badges"><i>Python</i><i>LLM</i><i>Twitch API</i></div><a class="more" href="https://github.com/kidjinbruh-del/twitch-aggregator">Open repository →</a></article>
+<article class="card"><div class="card-top"><span class="tag">Knowledge</span><span class="status experimental">Experimental</span></div><img class="art a6" src="images/drevo-yazyka.svg" alt="Drevo Yazyka" loading="lazy"><div class="meta">SEMANTICS</div><h3>Drevo Yazyka</h3><p>Структура значений и смысловых связей слов.</p><div class="badges"><i>Kotlin</i><i>Graph</i><i>Semantics</i></div><a class="more" href="https://github.com/kidjinbruh-del/drevo-yazyka">Open repository →</a></article>
+<article class="card"><div class="card-top"><span class="tag">Education</span><span class="status tool">Tool</span></div><img class="art a3" src="images/rfc-garden.svg" alt="RFC Garden" loading="lazy"><div class="meta">VISUALIZATION</div><h3>RFC Garden</h3><p>Интерактивная визуализация OSI и сетевых протоколов.</p><div class="badges"><i>JavaScript</i><i>Canvas</i><i>OSI</i></div><a class="more" href="https://github.com/kidjinbruh-del/rfc-garden">Open repository →</a></article>
+<article class="card"><div class="card-top"><span class="tag">Android</span><span class="status tool">Tool</span></div><img class="art a1" src="images/repair-master.svg" alt="Мастер по ремонту" loading="lazy"><div class="meta">OFFLINE REFERENCE</div><h3>Мастер по ремонту</h3><p>89 пошаговых инструкций по ремонту электроники.</p><div class="badges"><i>Kotlin</i><i>Compose</i><i>Offline</i></div><a class="more" href="https://github.com/kidjinbruh-del/repair-master-android">Open repository →</a></article>
+<article class="card"><div class="card-top"><span class="tag">Android</span><span class="status stable">Stable</span></div><img class="shot" src="images/shots/mood.png" alt="Mood Diary" loading="lazy"><div class="meta">LOCAL DATA</div><h3>Mood Diary</h3><p>Дневник настроения, паттерны и PDF-отчёт.</p><div class="badges"><i>Capacitor</i><i>PDF</i><i>Local-first</i></div><a class="more" href="https://github.com/kidjinbruh-del/mood-diary">Open repository →</a></article>
+<article class="card"><div class="card-top"><span class="tag">Android</span><span class="status stable">Stable</span></div><img class="shot" src="images/shots/speedmeter.png" alt="Speedmeter" loading="lazy"><div class="meta">SPEEDTEST</div><h3>Speedmeter</h3><p>Download, upload, latency, jitter и офлайн-история.</p><div class="badges"><i>Kotlin</i><i>Compose</i><i>Network</i></div><a class="more" href="https://github.com/kidjinbruh-del/speedmeter-android">Open repository →</a></article>
+<article class="card"><div class="card-top"><span class="tag">Tools</span><span class="status tool">Tool</span></div><img class="art a5" src="images/pc-doctor.svg" alt="PC Doctor" loading="lazy"><div class="meta">WINDOWS</div><h3>PC Doctor</h3><p>Разбор аварийных выключений по журналам Windows.</p><div class="badges"><i>PowerShell</i><i>Event Log</i></div><a class="more" href="https://github.com/kidjinbruh-del/pc-doctor">Open repository →</a></article>
+<article class="card"><div class="card-top"><span class="tag">Tools</span><span class="status experimental">Experimental</span></div><img class="art a6" src="images/device-lab.svg" alt="Device Lab" loading="lazy"><div class="meta">ADB LAB</div><h3>Device Lab</h3><p>Телефон как лаборатория: веб-панель и сценарии через adb.</p><div class="badges"><i>PowerShell</i><i>adb</i></div><a class="more" href="https://github.com/kidjinbruh-del/device-lab">Open repository →</a></article>
+<article class="card"><div class="card-top"><span class="tag">Android</span><span class="status experimental">Experimental</span></div><img class="art a1" src="images/chronic-notebook-android.svg" alt="Chronic Notebook" loading="lazy"><div class="meta">HEALTH LOG</div><h3>Chronic Notebook</h3><p>Дневник хронических состояний и динамики симптомов.</p><div class="badges"><i>Kotlin</i><i>Room</i></div><a class="more" href="https://github.com/kidjinbruh-del/chronic-notebook-android">Open repository →</a></article>
+<article class="card"><div class="card-top"><span class="tag">Android</span><span class="status tool">Tool</span></div><img class="art a2" src="images/medicine-storage.svg" alt="Medicine Storage" loading="lazy"><div class="meta">INVENTORY</div><h3>Medicine Storage</h3><p>Остатки лекарств и сроки годности, офлайн.</p><div class="badges"><i>Kotlin</i><i>Room</i></div><a class="more" href="https://github.com/kidjinbruh-del/medicine-storage">Open repository →</a></article>
+<article class="card"><div class="card-top"><span class="tag">Android</span><span class="status stable">Stable</span></div><img class="art a3" src="images/meow-meow-zapisi.svg" alt="Meow Meow Zapisi" loading="lazy"><div class="meta">WORKSHOP</div><h3>Meow Meow Zapisi</h3><p>Заказы, чек-листы, запчасти и заметки мастерской.</p><div class="badges"><i>Kotlin</i><i>Compose</i><i>Room</i></div><a class="more" href="https://github.com/kidjinbruh-del/meow-meow-zapisi">Open repository →</a></article>
+<article class="card"><div class="card-top"><span class="tag">Tools</span><span class="status experimental">Experimental</span></div><img class="art a4" src="images/plan-local.svg" alt="Plan Local" loading="lazy"><div class="meta">PLANNER</div><h3>Plan Local</h3><p>Локальный планировщик без облака.</p><div class="badges"><i>JavaScript</i><i>Local-first</i></div><a class="more" href="https://github.com/kidjinbruh-del/plan-local">Open repository →</a></article>
+<article class="card"><div class="card-top"><span class="tag">Game</span><span class="status archived">Archived</span></div><img class="art a5" src="images/autominers.svg" alt="AutoMiners" loading="lazy"><div class="meta">MINDUSTRY MOD</div><h3>AutoMiners</h3><p>JS-мод с автоматическими шахтёрскими дронами.</p><div class="badges"><i>JavaScript</i><i>Mindustry</i></div><a class="more" href="https://github.com/kidjinbruh-del/AutoMiners">Open repository →</a></article>
 </section>
 <button class="toggle" id="toggle" aria-expanded="false" onclick="toggleAll()">Показать все проекты (14)</button>
 
-<footer><span>© 2026 Пётр / kidjinbruh-del</span><span><a href="https://github.com/kidjinbruh-del">GitHub profile</a> · <a href="llms.txt">llms.txt</a></span></footer>
+<footer><span>© 2026 Пётр / Lab</span><span><a href="https://github.com/kidjinbruh-del">GitHub</a> · <a href="llms.txt">llms.txt</a></span></footer>
 </div>
 <script>
 function toggleAll(){var el=document.getElementById('all'),btn=document.getElementById('toggle');var open=el.classList.toggle('visible');btn.setAttribute('aria-expanded',String(open));btn.textContent=open?'Свернуть проекты':'Показать все проекты (14)';}
